@@ -1,0 +1,22 @@
+{
+  "profile_name": "我的預設歸檔設定",
+  "source_dir": "C:\\Users\\你的帳號\\Desktop\\檔案轉移區",
+  "target_dir": "C:\\Users\\你的帳號\\Box\\我的雲端作業區",
+  "excluded_target_folders": [
+    "下載",
+    "暫存",
+    "未分類"
+  ],
+  "folder_map_path": "C:\\Users\\你的帳號\\Desktop\\檔案轉移區\\資料夾地圖.md",
+  "archive_mode": "copy_and_mark",
+  "keep_empty_source_folders": true,
+  "archived_marker": "(已歸檔)",
+  "skip_markers": [
+    "(已歸檔)",
+    "（已歸檔）"
+  ],
+  "confirm_before_execute": true,
+  "conflict_policy": "ask",
+  "smart_rename_unclear_files": true,
+  "propose_new_subfolder": true
+}
