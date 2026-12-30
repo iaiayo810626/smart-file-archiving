@@ -1,0 +1,14 @@
+# 個人設定與本機資料夾地圖（禁止上傳個人路徑與內部目錄結構）
+config.json
+*資料夾地圖*.md
+references/
+
+# 系統與暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*
+__pycache__/
+*.pyc
